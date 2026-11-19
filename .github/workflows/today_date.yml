@@ -6,12 +6,12 @@ permissions:
 on:
   workflow_dispatch:
 
-  schedule:
-    # 日本時間04:00
-    - cron: '0 19 * * *'
-
-    # 日本時間05:00
-    - cron: '0 20 * * *'
+  # 定期実行は一時停止中。再開時は以下の schedule を有効化してください。
+  # schedule:
+  #   # 日本時間04:00
+  #   - cron: '0 19 * * *'
+  #   # 日本時間05:00
+  #   - cron: '0 20 * * *'
 
 
 jobs:

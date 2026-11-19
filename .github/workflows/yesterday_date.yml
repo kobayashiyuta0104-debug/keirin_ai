@@ -7,12 +7,12 @@ on:
   workflow_dispatch:
 
 
-  schedule:
-    # 日本時間02:00
-    - cron: '0 17 * * *'
-
-    # 日本時間03:00
-    - cron: '0 18 * * *'
+  # 定期実行は一時停止中。再開時は以下の schedule を有効化してください。
+  # schedule:
+  #   # 日本時間02:00
+  #   - cron: '0 17 * * *'
+  #   # 日本時間03:00
+  #   - cron: '0 18 * * *'
 
 jobs:
   run:
