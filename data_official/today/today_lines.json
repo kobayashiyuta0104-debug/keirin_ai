@@ -1,64 +1,131 @@
 {
     "program": "020_build_today_lines.py",
     "data_type": "LINES",
-    "target_date": "20261213",
+    "target_date": "20261214",
     "race_count": 72,
     "line_found_count": 54,
     "races": [
         {
-            "race_key": "20261213_1 R 奈良_1R",
+            "race_key": "20261214_1 R 小田原_1R",
             "line_found": true,
             "main_lines": [
                 [
+                    1,
+                    5
+                ],
+                [
+                    7,
+                    2
+                ],
+                [
+                    3,
+                    4,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "1 R 小田原",
+            "race_no": 1
+        },
+        {
+            "race_key": "20261214_1 R 松戸_1R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
                     7,
                     1
                 ],
                 [
-                    4,
-                    2
-                ],
-                [
                     5
                 ],
                 [
-                    6,
-                    3
+                    3,
+                    4,
+                    6
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 2,
+                    "position": 3,
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
+                    "line": 1,
                     "position": 1,
                     "seri": 0
                 },
-                "5": {
+                "3": {
                     "line": 3,
                     "position": 1,
                     "seri": 0
                 },
-                "6": {
-                    "line": 4,
+                "4": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
                     "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
                     "seri": 0
                 },
                 "7": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "8": {
@@ -72,94 +139,25 @@
                     "seri": 0
                 }
             },
-            "jo_code": "53",
-            "jo_name": "1 R 奈良",
+            "jo_code": "31",
+            "jo_name": "1 R 松戸",
             "race_no": 1
         },
         {
-            "race_key": "20261213_1 R 立川_1R",
+            "race_key": "20261214_10 R 小田原_10R",
             "line_found": true,
             "main_lines": [
                 [
-                    3,
+                    7,
                     1,
-                    7
-                ],
-                [
                     6
                 ],
                 [
                     2,
-                    4,
-                    5
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "1 R 立川",
-            "race_no": 1
-        },
-        {
-            "race_key": "20261213_10 R 奈良_10R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    1,
-                    5
+                    4
                 ],
                 [
-                    6,
-                    2
-                ],
-                [
-                    7,
+                    5,
                     3
                 ]
             ],
@@ -171,7 +169,7 @@
                 },
                 "2": {
                     "line": 2,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "3": {
@@ -180,22 +178,22 @@
                     "seri": 0
                 },
                 "4": {
-                    "line": 1,
-                    "position": 1,
+                    "line": 2,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
                     "line": 1,
                     "position": 3,
                     "seri": 0
                 },
-                "6": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
                 "7": {
-                    "line": 3,
+                    "line": 1,
                     "position": 1,
                     "seri": 0
                 },
@@ -210,925 +208,22 @@
                     "seri": 0
                 }
             },
-            "jo_code": "53",
-            "jo_name": "10 R 奈良",
+            "jo_code": "36",
+            "jo_name": "10 R 小田原",
             "race_no": 10
         },
         {
-            "race_key": "20261213_11 R 奈良_11R",
+            "race_key": "20261214_10 R 松戸_10R",
             "line_found": true,
             "main_lines": [
                 [
+                    1,
                     4,
-                    7,
-                    1
+                    6
                 ],
                 [
                     5,
                     2
-                ],
-                [
-                    3,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "11 R 奈良",
-            "race_no": 11
-        },
-        {
-            "race_key": "20261213_12 R 奈良_12R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    2,
-                    7
-                ],
-                [
-                    3,
-                    1
-                ],
-                [
-                    5
-                ],
-                [
-                    4,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "12 R 奈良",
-            "race_no": 12
-        },
-        {
-            "race_key": "20261213_2 R 奈良_2R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    6
-                ],
-                [
-                    7,
-                    2
-                ],
-                [
-                    5,
-                    3,
-                    4
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "2 R 奈良",
-            "race_no": 2
-        },
-        {
-            "race_key": "20261213_2 R 立川_2R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    1,
-                    5,
-                    6,
-                    3
-                ],
-                [
-                    7,
-                    2
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 5,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 4,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "2 R 立川",
-            "race_no": 2
-        },
-        {
-            "race_key": "20261213_3 R 奈良_3R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    7,
-                    1
-                ],
-                [
-                    2,
-                    5
-                ],
-                [
-                    4,
-                    3,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "3 R 奈良",
-            "race_no": 3
-        },
-        {
-            "race_key": "20261213_3 R 立川_3R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    2,
-                    4
-                ],
-                [
-                    1,
-                    7
-                ],
-                [
-                    3,
-                    5,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "3 R 立川",
-            "race_no": 3
-        },
-        {
-            "race_key": "20261213_4 R 奈良_4R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    5,
-                    7,
-                    4
-                ],
-                [
-                    6,
-                    2
-                ],
-                [
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 4,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "4 R 奈良",
-            "race_no": 4
-        },
-        {
-            "race_key": "20261213_4 R 立川_4R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    5,
-                    6
-                ],
-                [
-                    4,
-                    2
-                ],
-                [
-                    3,
-                    7
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "4 R 立川",
-            "race_no": 4
-        },
-        {
-            "race_key": "20261213_5 R 奈良_5R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7
-                ],
-                [
-                    2,
-                    5
-                ],
-                [
-                    4
-                ],
-                [
-                    3,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "5 R 奈良",
-            "race_no": 5
-        },
-        {
-            "race_key": "20261213_5 R 立川_5R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    2,
-                    5,
-                    6
-                ],
-                [
-                    7,
-                    1
-                ],
-                [
-                    3,
-                    4
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "5 R 立川",
-            "race_no": 5
-        },
-        {
-            "race_key": "20261213_6 R 奈良_6R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    1,
-                    6
-                ],
-                [
-                    2,
-                    7
-                ],
-                [
-                    3,
-                    5
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "6 R 奈良",
-            "race_no": 6
-        },
-        {
-            "race_key": "20261213_6 R 立川_6R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    7,
-                    1,
-                    2
-                ],
-                [
-                    4
-                ],
-                [
-                    6
-                ],
-                [
-                    5,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "28",
-            "jo_name": "6 R 立川",
-            "race_no": 6
-        },
-        {
-            "race_key": "20261213_7 R 奈良_7R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7
-                ],
-                [
-                    4,
-                    2
-                ],
-                [
-                    6
-                ],
-                [
-                    5,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "7 R 奈良",
-            "race_no": 7
-        },
-        {
-            "race_key": "20261213_7 R 立川_7R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    1,
-                    6
-                ],
-                [
-                    2,
-                    5
                 ],
                 [
                     7,
@@ -1138,12 +233,12 @@
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "2": {
                     "line": 2,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "3": {
@@ -1153,12 +248,12 @@
                 },
                 "4": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
                     "line": 2,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "6": {
@@ -1182,684 +277,31 @@
                     "seri": 0
                 }
             },
-            "jo_code": "28",
-            "jo_name": "7 R 立川",
-            "race_no": 7
-        },
-        {
-            "race_key": "20261213_8 R 奈良_8R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7
-                ],
-                [
-                    5,
-                    2
-                ],
-                [
-                    6
-                ],
-                [
-                    4,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "8 R 奈良",
-            "race_no": 8
-        },
-        {
-            "race_key": "20261213_9 R 奈良_9R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    2,
-                    6
-                ],
-                [
-                    1,
-                    7
-                ],
-                [
-                    3,
-                    5
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "53",
-            "jo_name": "9 R 奈良",
-            "race_no": 9
-        },
-        {
-            "race_key": "20261213_佐世保_10R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    9,
-                    1,
-                    7
-                ],
-                [
-                    8,
-                    2,
-                    4
-                ],
-                [
-                    5,
-                    6,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 3,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
+            "jo_code": "31",
+            "jo_name": "10 R 松戸",
             "race_no": 10
         },
         {
-            "race_key": "20261213_佐世保_11R",
+            "race_key": "20261214_11 R 小田原_11R",
             "line_found": true,
             "main_lines": [
                 [
-                    7,
-                    2,
+                    4,
+                    1,
                     5
-                ],
-                [
-                    8,
-                    1,
-                    6
-                ],
-                [
-                    4,
-                    9,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 11
-        },
-        {
-            "race_key": "20261213_佐世保_12R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    5,
-                    1,
-                    8,
-                    6
-                ],
-                [
-                    2
-                ],
-                [
-                    3,
-                    7
-                ],
-                [
-                    9,
-                    4
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 4,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 12
-        },
-        {
-            "race_key": "20261213_佐世保_1R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    3,
-                    9
-                ],
-                [
-                    1,
-                    6
-                ],
-                [
-                    4,
-                    2,
-                    8
-                ],
-                [
-                    7,
-                    5
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 1
-        },
-        {
-            "race_key": "20261213_佐世保_2R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    5,
-                    1,
-                    6
-                ],
-                [
-                    3
-                ],
-                [
-                    9,
-                    7,
-                    2
-                ],
-                [
-                    4,
-                    8
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 2
-        },
-        {
-            "race_key": "20261213_佐世保_3R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    5,
-                    9,
-                    1
-                ],
-                [
-                    2,
-                    4
-                ],
-                [
-                    6
-                ],
-                [
-                    8,
-                    7,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 3,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 3
-        },
-        {
-            "race_key": "20261213_佐世保_4R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    9,
-                    2,
-                    7
-                ],
-                [
-                    8,
-                    3
-                ],
-                [
-                    4,
-                    1
-                ],
-                [
-                    5
-                ],
-                [
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 5,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 4
-        },
-        {
-            "race_key": "20261213_佐世保_5R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    3,
-                    9
-                ],
-                [
-                    5,
-                    1
                 ],
                 [
                     6,
-                    2,
-                    8
+                    3
                 ],
                 [
                     7,
-                    4
+                    2
                 ]
             ],
             "cars": {
                 "1": {
-                    "line": 2,
+                    "line": 1,
                     "position": 2,
                     "seri": 0
                 },
@@ -1869,238 +311,86 @@
                     "seri": 0
                 },
                 "3": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
                     "line": 1,
                     "position": 1,
                     "seri": 0
                 },
-                "4": {
-                    "line": 4,
-                    "position": 2,
+                "5": {
+                    "line": 1,
+                    "position": 3,
                     "seri": 0
                 },
-                "5": {
+                "6": {
                     "line": 2,
                     "position": 1,
                     "seri": 0
                 },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
                 "7": {
-                    "line": 4,
+                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
                 "8": {
-                    "line": 3,
-                    "position": 3,
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 },
                 "9": {
-                    "line": 1,
-                    "position": 2,
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 }
             },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 5
+            "jo_code": "36",
+            "jo_name": "11 R 小田原",
+            "race_no": 11
         },
         {
-            "race_key": "20261213_佐世保_6R",
+            "race_key": "20261214_11 R 松戸_11R",
             "line_found": true,
             "main_lines": [
                 [
                     2,
                     4
-                ],
-                [
-                    3,
-                    7
-                ],
-                [
-                    8,
-                    5
                 ],
                 [
                     1,
-                    9
-                ],
-                [
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 5,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 6
-        },
-        {
-            "race_key": "20261213_佐世保_7R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    7,
-                    1
-                ],
-                [
-                    3,
-                    9
-                ],
-                [
-                    8,
                     5
                 ],
                 [
-                    2,
-                    4,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "9": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                }
-            },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 7
-        },
-        {
-            "race_key": "20261213_佐世保_8R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    9,
-                    1
-                ],
-                [
-                    2,
-                    7
-                ],
-                [
+                    7,
                     3,
-                    5,
                     6
-                ],
-                [
-                    4,
-                    8
                 ]
             ],
             "cars": {
                 "1": {
-                    "line": 1,
-                    "position": 2,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
+                    "line": 1,
                     "position": 1,
                     "seri": 0
                 },
                 "3": {
                     "line": 3,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "4": {
-                    "line": 4,
-                    "position": 1,
+                    "line": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
-                    "line": 3,
+                    "line": 2,
                     "position": 2,
                     "seri": 0
                 },
@@ -2110,50 +400,111 @@
                     "seri": 0
                 },
                 "7": {
-                    "line": 2,
-                    "position": 2,
+                    "line": 3,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
-                    "line": 4,
-                    "position": 2,
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 },
                 "9": {
-                    "line": 1,
-                    "position": 1,
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 }
             },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 8
+            "jo_code": "31",
+            "jo_name": "11 R 松戸",
+            "race_no": 11
         },
         {
-            "race_key": "20261213_佐世保_9R",
+            "race_key": "20261214_12 R 小田原_12R",
             "line_found": true,
             "main_lines": [
                 [
-                    1
-                ],
-                [
-                    2
+                    2,
+                    5
                 ],
                 [
                     3
                 ],
                 [
-                    9
+                    4
                 ],
                 [
-                    4,
-                    8
-                ],
-                [
-                    5
-                ],
-                [
+                    6,
+                    1,
                     7
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 4,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "12 R 小田原",
+            "race_no": 12
+        },
+        {
+            "race_key": "20261214_2 R 小田原_2R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    1,
+                    4
+                ],
+                [
+                    2,
+                    7
+                ],
+                [
+                    3
                 ],
                 [
                     6
@@ -2162,7 +513,7 @@
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "2": {
@@ -2176,74 +527,638 @@
                     "seri": 0
                 },
                 "4": {
-                    "line": 5,
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "2 R 小田原",
+            "race_no": 2
+        },
+        {
+            "race_key": "20261214_2 R 松戸_2R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    3,
+                    7,
+                    5
+                ],
+                [
+                    2
+                ],
+                [
+                    1,
+                    6,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "2 R 松戸",
+            "race_no": 2
+        },
+        {
+            "race_key": "20261214_3 R 小田原_3R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
+                    1
+                ],
+                [
+                    4,
+                    2
+                ],
+                [
+                    3,
+                    5,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
                     "position": 1,
                     "seri": 0
                 },
                 "5": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "3 R 小田原",
+            "race_no": 3
+        },
+        {
+            "race_key": "20261214_3 R 松戸_3R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    3,
+                    7,
+                    5
+                ],
+                [
+                    4,
+                    1
+                ],
+                [
+                    2,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "3 R 松戸",
+            "race_no": 3
+        },
+        {
+            "race_key": "20261214_4 R 小田原_4R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    4,
+                    7
+                ],
+                [
+                    5,
+                    3
+                ],
+                [
+                    2,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "4 R 小田原",
+            "race_no": 4
+        },
+        {
+            "race_key": "20261214_4 R 松戸_4R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    7,
+                    4
+                ],
+                [
+                    1
+                ],
+                [
+                    3,
+                    6
+                ],
+                [
+                    5
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "4 R 松戸",
+            "race_no": 4
+        },
+        {
+            "race_key": "20261214_5 R 小田原_5R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
+                    1
+                ],
+                [
+                    4
+                ],
+                [
+                    2,
+                    5
+                ],
+                [
+                    3,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "5 R 小田原",
+            "race_no": 5
+        },
+        {
+            "race_key": "20261214_5 R 松戸_5R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7
+                ],
+                [
+                    1
+                ],
+                [
+                    3
+                ],
+                [
+                    2
+                ],
+                [
+                    6
+                ],
+                [
+                    4
+                ],
+                [
+                    5
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
                     "line": 6,
                     "position": 1,
                     "seri": 0
                 },
-                "6": {
-                    "line": 8,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
+                "5": {
                     "line": 7,
                     "position": 1,
                     "seri": 0
                 },
-                "8": {
+                "6": {
                     "line": 5,
-                    "position": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 },
                 "9": {
-                    "line": 4,
-                    "position": 1,
+                    "line": null,
+                    "position": null,
                     "seri": 0
                 }
             },
-            "jo_code": "85",
-            "jo_name": "佐世保",
-            "race_no": 9
+            "jo_code": "31",
+            "jo_name": "5 R 松戸",
+            "race_no": 5
         },
         {
-            "race_key": "20261213_前橋_10R",
+            "race_key": "20261214_6 R 小田原_6R",
             "line_found": true,
             "main_lines": [
                 [
+                    4,
+                    7,
+                    1
+                ],
+                [
+                    6,
                     2
+                ],
+                [
+                    5,
+                    3
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "6 R 小田原",
+            "race_no": 6
+        },
+        {
+            "race_key": "20261214_6 R 松戸_6R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5
                 ],
                 [
                     3
                 ],
                 [
-                    4
+                    1
+                ],
+                [
+                    2
                 ],
                 [
                     6
                 ],
                 [
-                    5
-                ],
-                [
-                    1
-                ],
-                [
                     7
+                ],
+                [
+                    4
                 ]
             ],
             "cars": {
                 "1": {
-                    "line": 6,
+                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 1,
+                    "line": 4,
                     "position": 1,
                     "seri": 0
                 },
@@ -2253,362 +1168,12 @@
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 5,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
                     "line": 7,
                     "position": 1,
                     "seri": 0
                 },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 10
-        },
-        {
-            "race_key": "20261213_前橋_11R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    3,
-                    4,
-                    7
-                ],
-                [
-                    2
-                ],
-                [
-                    6,
-                    1,
-                    5
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 11
-        },
-        {
-            "race_key": "20261213_前橋_1R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7,
-                    3,
-                    5
-                ],
-                [
-                    2,
-                    4
-                ],
-                [
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
                 "5": {
                     "line": 1,
-                    "position": 4,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 1
-        },
-        {
-            "race_key": "20261213_前橋_2R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7
-                ],
-                [
-                    3
-                ],
-                [
-                    4
-                ],
-                [
-                    2,
-                    5,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 2
-        },
-        {
-            "race_key": "20261213_前橋_3R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    5,
-                    7,
-                    2
-                ],
-                [
-                    1,
-                    3,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 4,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 3
-        },
-        {
-            "race_key": "20261213_前橋_4R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1
-                ],
-                [
-                    3
-                ],
-                [
-                    5
-                ],
-                [
-                    2
-                ],
-                [
-                    6
-                ],
-                [
-                    4
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 6,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
@@ -2618,8 +1183,8 @@
                     "seri": 0
                 },
                 "7": {
-                    "line": null,
-                    "position": null,
+                    "line": 6,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -2633,17 +1198,430 @@
                     "seri": 0
                 }
             },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 4
+            "jo_code": "31",
+            "jo_name": "6 R 松戸",
+            "race_no": 6
         },
         {
-            "race_key": "20261213_前橋_5R",
+            "race_key": "20261214_7 R 小田原_7R",
             "line_found": true,
             "main_lines": [
                 [
-                    6,
+                    4,
+                    3
+                ],
+                [
+                    2,
+                    7,
+                    5
+                ],
+                [
+                    1,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "7 R 小田原",
+            "race_no": 7
+        },
+        {
+            "race_key": "20261214_7 R 松戸_7R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    4
+                ],
+                [
+                    7,
                     5,
+                    3
+                ],
+                [
+                    2,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "7 R 松戸",
+            "race_no": 7
+        },
+        {
+            "race_key": "20261214_8 R 小田原_8R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    3,
+                    5
+                ],
+                [
+                    7,
+                    4,
+                    2
+                ],
+                [
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "8 R 小田原",
+            "race_no": 8
+        },
+        {
+            "race_key": "20261214_8 R 松戸_8R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
+                    2
+                ],
+                [
+                    4,
+                    1,
+                    5
+                ],
+                [
+                    3,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "8 R 松戸",
+            "race_no": 8
+        },
+        {
+            "race_key": "20261214_9 R 小田原_9R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    2
+                ],
+                [
+                    6,
+                    1
+                ],
+                [
+                    3,
+                    7,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "36",
+            "jo_name": "9 R 小田原",
+            "race_no": 9
+        },
+        {
+            "race_key": "20261214_9 R 松戸_9R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    3,
+                    4
+                ],
+                [
+                    1
+                ],
+                [
+                    2,
+                    7,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "31",
+            "jo_name": "9 R 松戸",
+            "race_no": 9
+        },
+        {
+            "race_key": "20261214_奈良_10R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
                     3
                 ],
                 [
@@ -2652,7 +1630,10 @@
                 ],
                 [
                     2,
-                    7
+                    5
+                ],
+                [
+                    6
                 ]
             ],
             "cars": {
@@ -2668,7 +1649,7 @@
                 },
                 "3": {
                     "line": 1,
-                    "position": 3,
+                    "position": 2,
                     "seri": 0
                 },
                 "4": {
@@ -2677,18 +1658,18 @@
                     "seri": 0
                 },
                 "5": {
-                    "line": 1,
+                    "line": 3,
                     "position": 2,
                     "seri": 0
                 },
                 "6": {
-                    "line": 1,
+                    "line": 4,
                     "position": 1,
                     "seri": 0
                 },
                 "7": {
-                    "line": 3,
-                    "position": 2,
+                    "line": 1,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -2702,133 +1683,64 @@
                     "seri": 0
                 }
             },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 5
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 10
         },
         {
-            "race_key": "20261213_前橋_6R",
+            "race_key": "20261214_奈良_11R",
             "line_found": true,
             "main_lines": [
                 [
-                    2,
-                    5,
+                    1,
                     4
                 ],
                 [
-                    1,
-                    7
-                ],
-                [
-                    3,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 6
-        },
-        {
-            "race_key": "20261213_前橋_7R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    4,
-                    1,
-                    7
-                ],
-                [
+                    7,
                     3
-                ],
-                [
-                    6
                 ],
                 [
                     5,
                     2
+                ],
+                [
+                    6
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 4,
+                    "line": 3,
                     "position": 2,
                     "seri": 0
                 },
                 "3": {
                     "line": 2,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "4": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
                     "line": 3,
                     "position": 1,
                     "seri": 0
                 },
+                "6": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
                 "7": {
-                    "line": 1,
-                    "position": 3,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -2842,62 +1754,133 @@
                     "seri": 0
                 }
             },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 7
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 11
         },
         {
-            "race_key": "20261213_前橋_8R",
+            "race_key": "20261214_奈良_12R",
             "line_found": true,
             "main_lines": [
                 [
                     5,
-                    3
+                    1
                 ],
                 [
-                    1,
+                    2,
                     6
                 ],
                 [
+                    3,
+                    7,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 12
+        },
+        {
+            "race_key": "20261214_奈良_1R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
                     4,
-                    2,
+                    6
+                ],
+                [
+                    2
+                ],
+                [
+                    3,
+                    5
+                ],
+                [
                     7
                 ]
             ],
             "cars": {
                 "1": {
-                    "line": 2,
+                    "line": 1,
                     "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 3,
-                    "position": 2,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "3": {
-                    "line": 1,
-                    "position": 2,
+                    "line": 3,
+                    "position": 1,
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
                     "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
                     "position": 2,
                     "seri": 0
                 },
-                "7": {
+                "5": {
                     "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 1,
                     "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 4,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -2911,64 +1894,64 @@
                     "seri": 0
                 }
             },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 8
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 1
         },
         {
-            "race_key": "20261213_前橋_9R",
+            "race_key": "20261214_奈良_2R",
             "line_found": true,
             "main_lines": [
                 [
-                    1,
                     7,
+                    1
+                ],
+                [
                     5
-                ],
-                [
-                    3
-                ],
-                [
-                    4
                 ],
                 [
                     2,
                     6
+                ],
+                [
+                    4,
+                    3
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "2": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
                     "line": 3,
                     "position": 1,
                     "seri": 0
                 },
+                "3": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
                 "5": {
-                    "line": 1,
-                    "position": 3,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "6": {
-                    "line": 4,
+                    "line": 3,
                     "position": 2,
                     "seri": 0
                 },
                 "7": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -2982,16 +1965,17 @@
                     "seri": 0
                 }
             },
-            "jo_code": "22",
-            "jo_name": "前橋",
-            "race_no": 9
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 2
         },
         {
-            "race_key": "20261213_広島_10R",
+            "race_key": "20261214_奈良_3R",
             "line_found": true,
             "main_lines": [
                 [
                     1,
+                    4,
                     7
                 ],
                 [
@@ -3000,8 +1984,7 @@
                 ],
                 [
                     6,
-                    3,
-                    4
+                    3
                 ]
             ],
             "cars": {
@@ -3021,8 +2004,8 @@
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 3,
+                    "line": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
@@ -3037,7 +2020,496 @@
                 },
                 "7": {
                     "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 3
+        },
+        {
+            "race_key": "20261214_奈良_4R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
+                    1
+                ],
+                [
+                    2,
+                    5,
+                    6
+                ],
+                [
+                    3,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
                     "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 4
+        },
+        {
+            "race_key": "20261214_奈良_5R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    7
+                ],
+                [
+                    4,
+                    2
+                ],
+                [
+                    5,
+                    3
+                ],
+                [
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 5
+        },
+        {
+            "race_key": "20261214_奈良_6R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    6
+                ],
+                [
+                    1,
+                    5,
+                    7
+                ],
+                [
+                    4,
+                    3
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 6
+        },
+        {
+            "race_key": "20261214_奈良_7R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    7
+                ],
+                [
+                    2,
+                    4,
+                    5
+                ],
+                [
+                    3
+                ],
+                [
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 7
+        },
+        {
+            "race_key": "20261214_奈良_8R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    7,
+                    5,
+                    1
+                ],
+                [
+                    4,
+                    2
+                ],
+                [
+                    6,
+                    3
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 8
+        },
+        {
+            "race_key": "20261214_奈良_9R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    3
+                ],
+                [
+                    7,
+                    1
+                ],
+                [
+                    4
+                ],
+                [
+                    2,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "53",
+            "jo_name": "奈良",
+            "race_no": 9
+        },
+        {
+            "race_key": "20261214_広島_10R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    4,
+                    1
+                ],
+                [
+                    7,
+                    2
+                ],
+                [
+                    5,
+                    3,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -3056,27 +2528,29 @@
             "race_no": 10
         },
         {
-            "race_key": "20261213_広島_11R",
+            "race_key": "20261214_広島_11R",
             "line_found": true,
             "main_lines": [
                 [
-                    1,
-                    5
+                    5,
+                    1
                 ],
                 [
-                    7,
+                    4,
                     3
                 ],
                 [
-                    6,
-                    2,
-                    4
+                    7,
+                    2
+                ],
+                [
+                    6
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "2": {
@@ -3090,22 +2564,22 @@
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 3,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "5": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "6": {
-                    "line": 3,
+                    "line": 4,
                     "position": 1,
                     "seri": 0
                 },
                 "7": {
-                    "line": 2,
+                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
@@ -3125,57 +2599,61 @@
             "race_no": 11
         },
         {
-            "race_key": "20261213_広島_12R",
+            "race_key": "20261214_広島_12R",
             "line_found": true,
             "main_lines": [
                 [
-                    5,
                     1,
-                    7
+                    6
                 ],
                 [
-                    6,
-                    2
+                    4
                 ],
                 [
-                    4,
+                    5
+                ],
+                [
+                    7,
                     3
+                ],
+                [
+                    2
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
-                    "position": 2,
+                    "line": 5,
+                    "position": 1,
                     "seri": 0
                 },
                 "3": {
-                    "line": 3,
+                    "line": 4,
                     "position": 2,
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
                     "line": 2,
                     "position": 1,
                     "seri": 0
                 },
-                "7": {
+                "5": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
                     "line": 1,
-                    "position": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 4,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -3194,46 +2672,44 @@
             "race_no": 12
         },
         {
-            "race_key": "20261213_広島_1R",
+            "race_key": "20261214_広島_1R",
             "line_found": true,
             "main_lines": [
                 [
-                    7,
-                    3,
-                    1
+                    1,
+                    4,
+                    7
                 ],
                 [
-                    2
+                    3
                 ],
                 [
-                    4
+                    2,
+                    6
                 ],
                 [
                     5
-                ],
-                [
-                    6
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 3,
+                    "position": 1,
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
+                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
                 "3": {
-                    "line": 1,
-                    "position": 2,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
-                    "position": 1,
+                    "line": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "5": {
@@ -3242,293 +2718,297 @@
                     "seri": 0
                 },
                 "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "62",
+            "jo_name": "広島",
+            "race_no": 1
+        },
+        {
+            "race_key": "20261214_広島_2R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    1
+                ],
+                [
+                    6,
+                    2
+                ],
+                [
+                    7,
+                    3
+                ],
+                [
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "62",
+            "jo_name": "広島",
+            "race_no": 2
+        },
+        {
+            "race_key": "20261214_広島_3R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    7,
+                    5
+                ],
+                [
+                    4,
+                    1,
+                    6
+                ],
+                [
+                    3
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "62",
+            "jo_name": "広島",
+            "race_no": 3
+        },
+        {
+            "race_key": "20261214_広島_4R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    5,
+                    7
+                ],
+                [
+                    2,
+                    6
+                ],
+                [
+                    3,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "62",
+            "jo_name": "広島",
+            "race_no": 4
+        },
+        {
+            "race_key": "20261214_広島_5R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    5
+                ],
+                [
+                    3
+                ],
+                [
+                    1,
+                    6
+                ],
+                [
+                    4
+                ],
+                [
+                    7
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
                     "line": 5,
                     "position": 1,
                     "seri": 0
                 },
-                "7": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "62",
-            "jo_name": "広島",
-            "race_no": 1
-        },
-        {
-            "race_key": "20261213_広島_2R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7,
-                    2
-                ],
-                [
-                    5
-                ],
-                [
-                    3,
-                    4,
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 3,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 3,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "62",
-            "jo_name": "広島",
-            "race_no": 2
-        },
-        {
-            "race_key": "20261213_広島_3R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    1,
-                    7
-                ],
-                [
-                    2,
-                    4
-                ],
-                [
-                    5
-                ],
-                [
-                    6,
-                    3
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 4,
-                    "position": 2,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "62",
-            "jo_name": "広島",
-            "race_no": 3
-        },
-        {
-            "race_key": "20261213_広島_4R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    2,
-                    5,
-                    3
-                ],
-                [
-                    6,
-                    4,
-                    1
-                ],
-                [
-                    7
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 2,
-                    "position": 3,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "8": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                },
-                "9": {
-                    "line": null,
-                    "position": null,
-                    "seri": 0
-                }
-            },
-            "jo_code": "62",
-            "jo_name": "広島",
-            "race_no": 4
-        },
-        {
-            "race_key": "20261213_広島_5R",
-            "line_found": true,
-            "main_lines": [
-                [
-                    3,
-                    1,
-                    5
-                ],
-                [
-                    7,
-                    2,
-                    4
-                ],
-                [
-                    6
-                ]
-            ],
-            "cars": {
-                "1": {
-                    "line": 1,
-                    "position": 2,
-                    "seri": 0
-                },
-                "2": {
-                    "line": 2,
-                    "position": 2,
-                    "seri": 0
-                },
-                "3": {
-                    "line": 1,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
-                    "position": 3,
-                    "seri": 0
-                },
-                "5": {
-                    "line": 1,
-                    "position": 3,
-                    "seri": 0
-                },
-                "6": {
-                    "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "7": {
-                    "line": 2,
-                    "position": 1,
-                    "seri": 0
-                },
                 "8": {
                     "line": null,
                     "position": null,
@@ -3545,54 +3025,54 @@
             "race_no": 5
         },
         {
-            "race_key": "20261213_広島_6R",
+            "race_key": "20261214_広島_6R",
             "line_found": true,
             "main_lines": [
                 [
-                    1,
-                    5
+                    6,
+                    1
                 ],
                 [
-                    2,
-                    6
+                    3
                 ],
                 [
-                    3,
                     4
                 ],
                 [
-                    7
+                    7,
+                    2,
+                    5
                 ]
             ],
             "cars": {
                 "1": {
                     "line": 1,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
-                    "position": 1,
+                    "line": 4,
+                    "position": 2,
                     "seri": 0
                 },
                 "3": {
-                    "line": 3,
+                    "line": 2,
                     "position": 1,
                     "seri": 0
                 },
                 "4": {
                     "line": 3,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "5": {
-                    "line": 1,
-                    "position": 2,
+                    "line": 4,
+                    "position": 3,
                     "seri": 0
                 },
                 "6": {
-                    "line": 2,
-                    "position": 2,
+                    "line": 1,
+                    "position": 1,
                     "seri": 0
                 },
                 "7": {
@@ -3616,59 +3096,57 @@
             "race_no": 6
         },
         {
-            "race_key": "20261213_広島_7R",
+            "race_key": "20261214_広島_7R",
             "line_found": true,
             "main_lines": [
                 [
-                    2,
-                    7,
-                    6
-                ],
-                [
+                    5,
                     1,
                     4
                 ],
                 [
-                    3
+                    7,
+                    2
                 ],
                 [
-                    5
+                    6,
+                    3
                 ]
             ],
             "cars": {
                 "1": {
-                    "line": 2,
-                    "position": 1,
+                    "line": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "2": {
-                    "line": 1,
-                    "position": 1,
+                    "line": 2,
+                    "position": 2,
                     "seri": 0
                 },
                 "3": {
                     "line": 3,
-                    "position": 1,
-                    "seri": 0
-                },
-                "4": {
-                    "line": 2,
                     "position": 2,
                     "seri": 0
                 },
-                "5": {
-                    "line": 4,
-                    "position": 1,
-                    "seri": 0
-                },
-                "6": {
+                "4": {
                     "line": 1,
                     "position": 3,
                     "seri": 0
                 },
-                "7": {
+                "5": {
                     "line": 1,
-                    "position": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "8": {
@@ -3687,21 +3165,23 @@
             "race_no": 7
         },
         {
-            "race_key": "20261213_広島_8R",
+            "race_key": "20261214_広島_8R",
             "line_found": true,
             "main_lines": [
                 [
                     1,
+                    5,
                     7
                 ],
                 [
-                    5,
-                    2
+                    3
                 ],
                 [
-                    4,
-                    6,
-                    3
+                    2,
+                    6
+                ],
+                [
+                    4
                 ]
             ],
             "cars": {
@@ -3711,23 +3191,23 @@
                     "seri": 0
                 },
                 "2": {
-                    "line": 2,
-                    "position": 2,
+                    "line": 3,
+                    "position": 1,
                     "seri": 0
                 },
                 "3": {
-                    "line": 3,
-                    "position": 3,
+                    "line": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "4": {
-                    "line": 3,
+                    "line": 4,
                     "position": 1,
                     "seri": 0
                 },
                 "5": {
-                    "line": 2,
-                    "position": 1,
+                    "line": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "6": {
@@ -3737,7 +3217,7 @@
                 },
                 "7": {
                     "line": 1,
-                    "position": 2,
+                    "position": 3,
                     "seri": 0
                 },
                 "8": {
@@ -3756,21 +3236,21 @@
             "race_no": 8
         },
         {
-            "race_key": "20261213_広島_9R",
+            "race_key": "20261214_広島_9R",
             "line_found": true,
             "main_lines": [
                 [
-                    7,
+                    5,
                     1
                 ],
                 [
-                    4,
                     2,
-                    6
+                    7
                 ],
                 [
+                    4,
                     3,
-                    5
+                    6
                 ]
             ],
             "cars": {
@@ -3781,32 +3261,32 @@
                 },
                 "2": {
                     "line": 2,
-                    "position": 2,
+                    "position": 1,
                     "seri": 0
                 },
                 "3": {
                     "line": 3,
-                    "position": 1,
+                    "position": 2,
                     "seri": 0
                 },
                 "4": {
-                    "line": 2,
+                    "line": 3,
                     "position": 1,
                     "seri": 0
                 },
                 "5": {
-                    "line": 3,
-                    "position": 2,
+                    "line": 1,
+                    "position": 1,
                     "seri": 0
                 },
                 "6": {
-                    "line": 2,
+                    "line": 3,
                     "position": 3,
                     "seri": 0
                 },
                 "7": {
-                    "line": 1,
-                    "position": 1,
+                    "line": 2,
+                    "position": 2,
                     "seri": 0
                 },
                 "8": {
@@ -3825,7 +3305,7 @@
             "race_no": 9
         },
         {
-            "race_key": "20261213_玉野_1R",
+            "race_key": "20261214_玉野_1R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -3880,7 +3360,7 @@
             "race_no": 1
         },
         {
-            "race_key": "20261213_玉野_2R",
+            "race_key": "20261214_玉野_2R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -3935,7 +3415,7 @@
             "race_no": 2
         },
         {
-            "race_key": "20261213_玉野_3R",
+            "race_key": "20261214_玉野_3R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -3990,7 +3470,7 @@
             "race_no": 3
         },
         {
-            "race_key": "20261213_玉野_4R",
+            "race_key": "20261214_玉野_4R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4045,7 +3525,7 @@
             "race_no": 4
         },
         {
-            "race_key": "20261213_玉野_5R",
+            "race_key": "20261214_玉野_5R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4100,7 +3580,7 @@
             "race_no": 5
         },
         {
-            "race_key": "20261213_玉野_6R",
+            "race_key": "20261214_玉野_6R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4155,7 +3635,7 @@
             "race_no": 6
         },
         {
-            "race_key": "20261213_玉野_7R",
+            "race_key": "20261214_玉野_7R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4210,7 +3690,7 @@
             "race_no": 7
         },
         {
-            "race_key": "20261213_玉野_8R",
+            "race_key": "20261214_玉野_8R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4265,7 +3745,7 @@
             "race_no": 8
         },
         {
-            "race_key": "20261213_玉野_9R",
+            "race_key": "20261214_玉野_9R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4320,7 +3800,492 @@
             "race_no": 9
         },
         {
-            "race_key": "20261213_静岡_1R",
+            "race_key": "20261214_立川_1R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    3,
+                    1
+                ],
+                [
+                    4
+                ],
+                [
+                    2,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 1
+        },
+        {
+            "race_key": "20261214_立川_2R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    5
+                ],
+                [
+                    4,
+                    2,
+                    3
+                ],
+                [
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 3,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 2
+        },
+        {
+            "race_key": "20261214_立川_3R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    6
+                ],
+                [
+                    3
+                ],
+                [
+                    4
+                ],
+                [
+                    2,
+                    5,
+                    7
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 4,
+                    "position": 3,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 3
+        },
+        {
+            "race_key": "20261214_立川_4R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    6
+                ],
+                [
+                    5
+                ],
+                [
+                    1,
+                    4
+                ],
+                [
+                    3,
+                    7
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 4,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 4,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 4
+        },
+        {
+            "race_key": "20261214_立川_5R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    2,
+                    4,
+                    6
+                ],
+                [
+                    3,
+                    5
+                ],
+                [
+                    7,
+                    1
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 5
+        },
+        {
+            "race_key": "20261214_立川_6R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    5,
+                    1
+                ],
+                [
+                    2,
+                    4
+                ],
+                [
+                    7,
+                    3,
+                    6
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 2,
+                    "position": 2,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 6
+        },
+        {
+            "race_key": "20261214_立川_7R",
+            "line_found": true,
+            "main_lines": [
+                [
+                    1,
+                    7,
+                    3
+                ],
+                [
+                    6
+                ],
+                [
+                    2,
+                    5,
+                    4
+                ]
+            ],
+            "cars": {
+                "1": {
+                    "line": 1,
+                    "position": 1,
+                    "seri": 0
+                },
+                "2": {
+                    "line": 3,
+                    "position": 1,
+                    "seri": 0
+                },
+                "3": {
+                    "line": 1,
+                    "position": 3,
+                    "seri": 0
+                },
+                "4": {
+                    "line": 3,
+                    "position": 3,
+                    "seri": 0
+                },
+                "5": {
+                    "line": 3,
+                    "position": 2,
+                    "seri": 0
+                },
+                "6": {
+                    "line": 2,
+                    "position": 1,
+                    "seri": 0
+                },
+                "7": {
+                    "line": 1,
+                    "position": 2,
+                    "seri": 0
+                },
+                "8": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                },
+                "9": {
+                    "line": null,
+                    "position": null,
+                    "seri": 0
+                }
+            },
+            "jo_code": "28",
+            "jo_name": "立川",
+            "race_no": 7
+        },
+        {
+            "race_key": "20261214_静岡_1R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4375,7 +4340,7 @@
             "race_no": 1
         },
         {
-            "race_key": "20261213_静岡_2R",
+            "race_key": "20261214_静岡_2R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4430,7 +4395,7 @@
             "race_no": 2
         },
         {
-            "race_key": "20261213_静岡_3R",
+            "race_key": "20261214_静岡_3R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4485,7 +4450,7 @@
             "race_no": 3
         },
         {
-            "race_key": "20261213_静岡_4R",
+            "race_key": "20261214_静岡_4R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4540,7 +4505,7 @@
             "race_no": 4
         },
         {
-            "race_key": "20261213_静岡_5R",
+            "race_key": "20261214_静岡_5R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4595,7 +4560,7 @@
             "race_no": 5
         },
         {
-            "race_key": "20261213_静岡_6R",
+            "race_key": "20261214_静岡_6R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4650,7 +4615,7 @@
             "race_no": 6
         },
         {
-            "race_key": "20261213_静岡_7R",
+            "race_key": "20261214_静岡_7R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4705,7 +4670,7 @@
             "race_no": 7
         },
         {
-            "race_key": "20261213_静岡_8R",
+            "race_key": "20261214_静岡_8R",
             "line_found": false,
             "main_lines": [],
             "cars": {
@@ -4760,7 +4725,7 @@
             "race_no": 8
         },
         {
-            "race_key": "20261213_静岡_9R",
+            "race_key": "20261214_静岡_9R",
             "line_found": false,
             "main_lines": [],
             "cars": {
